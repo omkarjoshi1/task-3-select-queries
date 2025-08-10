@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task 3: SELECT Queries, Filtering, Sorting, and Aggregation
 
 ## 📌 Objective
@@ -48,3 +49,7 @@ SELECT u.Name AS CustomerName, o.OrderID, o.TotalAmount
 FROM Orders o
 JOIN Users u ON o.UserID = u.UserID
 ORDER BY o.OrderDate DESC;
+=======
+# task-3-select-queries
+task 3
+>>>>>>> c6bc7fa30985b7cf4874477da7e2f92d8949f148
